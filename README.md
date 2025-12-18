@@ -43,17 +43,17 @@ Indicators are implemented using Pandas rolling and exponential window functions
 ---
 
 ## Output Files
-The processed data is partitioned into **10 separate CSV files**, one per stock symbol:
-- result_AAPL.csv
-- result_AMD.csv
-- result_AMZN.csv
-- result_AVGO.csv
-- result_CSCO.csv
-- result_MSFT.csv
-- result_NFLX.csv
-- result_PEP.csv
-- result_TMUS.csv
-- result_TSLA.csv
+The processed data is partitioned into **10 separate CSV files**, one per stock symbol, stored under the `results/` directory:
+- results/result_AAPL.csv
+- results/result_AMD.csv
+- results/result_AMZN.csv
+- results/result_AVGO.csv
+- results/result_CSCO.csv
+- results/result_MSFT.csv
+- results/result_NFLX.csv
+- results/result_PEP.csv
+- results/result_TMUS.csv
+- results/result_TSLA.csv
 
 Each file contains **24 rows**, representing 24 months of data, along with OHLC values and technical indicators.
 
